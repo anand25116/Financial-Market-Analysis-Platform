@@ -1,0 +1,12 @@
+pandas
+pyarrow
+duckdb
+dask
+scikit-learn
+joblib
+fastapi
+uvicorn[standard]
+streamlit
+plotly
+matplotlib
+ishap   # optional for explainability
