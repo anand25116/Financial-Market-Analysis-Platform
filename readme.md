@@ -20,7 +20,7 @@ The **Financial & Market Analysis Platform** is a comprehensive tool designed to
 ## 💻 Installation
 1. Clone the repository:  
 ```bash
-git clone https://github.com/username/financial-market-analysis.git
+git clone https://github.com/anand25116/financial-market-analysis.git
 ```
 2. Navigate to the project folder:
 ```bash
