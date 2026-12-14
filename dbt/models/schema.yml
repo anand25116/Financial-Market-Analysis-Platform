@@ -1,0 +1,53 @@
+version: 2
+models:
+  - name: stg_loans
+    columns:
+      - name: loan_id
+        tests: [not_null]
+      - name: issue_date
+        tests: [not_null]
+  - name: fct_loans
+    description: One row per loan. Loaded incrementally by issue month.
+    columns:
+      - name: loan_id
+        tests: [unique, not_null]
+      - name: issue_month
+        tests: [not_null]
+      - name: is_default
+        tests:
+          - not_null
+          - accepted_values: {values: [0, 1], quote: false}
+      - name: loan_amount
+        tests: [not_null, {in_range: {min_value: 500, max_value: 40000}}]
+      - name: annual_income
+        tests: [not_null, {in_range: {min_value: 0, max_value: 20000000}}]
+      - name: fico
+        tests: [not_null, {in_range: {min_value: 300, max_value: 850}}]
+      - name: dti
+        tests: [{in_range: {min_value: 0, max_value: 100}}]
+      - name: emp_length_years
+        tests: [{in_range: {min_value: 0, max_value: 10}}]
+      - name: home_ownership
+        tests:
+          - accepted_values: {values: [RENT, MORTGAGE, OWN, OTHER, NONE, ANY]}
+      - name: purpose
+        tests:
+          - not_null
+          - accepted_values:
+              values: [debt_consolidation, credit_card, home_improvement, other, major_purchase, medical,
+                       small_business, car, moving, vacation, house, wedding, renewable_energy, educational]
+      - name: addr_state
+        tests:
+          - not_null
+          - dbt_expectations_free_length: {length: 2}
+  - name: vintage_performance
+    columns:
+      - name: default_rate
+        tests: [{in_range: {min_value: 0, max_value: 1}}]
+  - name: model_features
+    columns:
+      - name: loan_id
+        tests: [unique]
+      - name: split
+        tests:
+          - accepted_values: {values: [train, valid, test]}

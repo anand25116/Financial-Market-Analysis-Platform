@@ -1,0 +1,14 @@
+{
+ "random_split": {
+  "auc": 0.6507,
+  "mean_pred": 0.463,
+  "default_rate": 0.1998,
+  "test_loans": 269537
+ },
+ "out_of_time": {
+  "auc": 0.6405,
+  "mean_pred": 0.4654,
+  "default_rate": 0.2242,
+  "test_loans": 518334
+ }
+}

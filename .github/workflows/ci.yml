@@ -1,0 +1,22 @@
+name: ci
+
+on:
+  pull_request:
+  push:
+    branches: [master]
+
+jobs:
+  sample:
+    # the whole pipeline on a 2% sample of the real loans that lives in the repo
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: replay the loan book quarter by quarter, running every dbt test after each load
+        run: make replay
+      - name: unit, parity and end-to-end tests
+        run: make test
