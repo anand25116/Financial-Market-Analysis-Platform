@@ -82,7 +82,7 @@ within a few points of what happened.
 - **Recent vintages look safer than they are.** The file only keeps loans that finished.
   A 2018 loan can only be finished by paying off early or by defaulting early, so the
   observed default rate falls to 2.4% for 2018 Q4. Those quarters are reported, not trusted.
-- **DTI has sentinels.** 495 loans have a debt-to-income above 100 and 38 have exactly 999.
+- **DTI has sentinels.** 533 loans have a debt-to-income above 100, and 38 of them are exactly 999.
   Staging turns them into null with a `dti_unknown` flag instead of dropping them. All of
   them were issued in 2015 or later, so the flag never appears in the training years.
 - **Employment length has a hidden unknown.** 78,188 loans say `NI`. The original code read
