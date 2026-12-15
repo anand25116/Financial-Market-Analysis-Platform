@@ -1,0 +1,10 @@
+pandas==3.0.5
+pyarrow==26.0.1
+duckdb==1.5.6
+dbt-core==1.12.8
+dbt-duckdb==1.11.1
+scikit-learn==1.10.0
+joblib
+pytest==9.1.1
+# only for model/original_method.py, which re-runs the old recipe for comparison
+imbalanced-learn==0.14.2

@@ -1,0 +1,257 @@
+{
+ "reference": "training loans 2007-2014",
+ "quarters": [
+  {
+   "quarter": "2016Q1",
+   "loans": 111920,
+   "actual_default_rate": 0.2036,
+   "predicted_default_rate": 0.1982,
+   "psi": {
+    "loan_amount": 0.013,
+    "log_income": 0.0251,
+    "loan_to_income": 0.004,
+    "dti": 0.0678,
+    "fico": 0.0038,
+    "emp_length_years": 0.0279,
+    "dti_unknown": 0.0001,
+    "emp_length_unknown": 0.01,
+    "purpose": 0.0273,
+    "home_ownership": 0.0121,
+    "addr_state": 0.0585
+   },
+   "max_psi_feature": "dti",
+   "status": "stable"
+  },
+  {
+   "quarter": "2016Q2",
+   "loans": 62937,
+   "actual_default_rate": 0.2534,
+   "predicted_default_rate": 0.1976,
+   "psi": {
+    "loan_amount": 0.008,
+    "log_income": 0.0088,
+    "loan_to_income": 0.0063,
+    "dti": 0.0423,
+    "fico": 0.0044,
+    "emp_length_years": 0.0226,
+    "dti_unknown": 0.0002,
+    "emp_length_unknown": 0.0061,
+    "purpose": 0.0452,
+    "home_ownership": 0.0135,
+    "addr_state": 0.0672
+   },
+   "max_psi_feature": "addr_state",
+   "status": "stable"
+  },
+  {
+   "quarter": "2016Q3",
+   "loans": 60888,
+   "actual_default_rate": 0.2596,
+   "predicted_default_rate": 0.1946,
+   "psi": {
+    "loan_amount": 0.01,
+    "log_income": 0.013,
+    "loan_to_income": 0.0212,
+    "dti": 0.0109,
+    "fico": 0.0109,
+    "emp_length_years": 0.0197,
+    "dti_unknown": 0.0,
+    "emp_length_unknown": 0.0031,
+    "purpose": 0.0476,
+    "home_ownership": 0.0131,
+    "addr_state": 0.0758
+   },
+   "max_psi_feature": "addr_state",
+   "status": "stable"
+  },
+  {
+   "quarter": "2016Q4",
+   "loans": 57312,
+   "actual_default_rate": 0.2389,
+   "predicted_default_rate": 0.1891,
+   "psi": {
+    "loan_amount": 0.0249,
+    "log_income": 0.0331,
+    "loan_to_income": 0.0555,
+    "dti": 0.0295,
+    "fico": 0.0052,
+    "emp_length_years": 0.0206,
+    "dti_unknown": 0.0008,
+    "emp_length_unknown": 0.0076,
+    "purpose": 0.0414,
+    "home_ownership": 0.0088,
+    "addr_state": 0.0821
+   },
+   "max_psi_feature": "addr_state",
+   "status": "stable"
+  },
+  {
+   "quarter": "2017Q1",
+   "loans": 46858,
+   "actual_default_rate": 0.2293,
+   "predicted_default_rate": 0.1876,
+   "psi": {
+    "loan_amount": 0.0214,
+    "log_income": 0.0508,
+    "loan_to_income": 0.0439,
+    "dti": 0.0199,
+    "fico": 0.0047,
+    "emp_length_years": 0.0234,
+    "dti_unknown": 0.0011,
+    "emp_length_unknown": 0.0104,
+    "purpose": 0.0361,
+    "home_ownership": 0.0169,
+    "addr_state": 0.0752
+   },
+   "max_psi_feature": "addr_state",
+   "status": "stable"
+  },
+  {
+   "quarter": "2017Q2",
+   "loans": 44456,
+   "actual_default_rate": 0.238,
+   "predicted_default_rate": 0.1857,
+   "psi": {
+    "loan_amount": 0.0303,
+    "log_income": 0.045,
+    "loan_to_income": 0.0642,
+    "dti": 0.0261,
+    "fico": 0.0095,
+    "emp_length_years": 0.0207,
+    "dti_unknown": 0.0024,
+    "emp_length_unknown": 0.0068,
+    "purpose": 0.0621,
+    "home_ownership": 0.0094,
+    "addr_state": 0.0771
+   },
+   "max_psi_feature": "addr_state",
+   "status": "stable"
+  },
+  {
+   "quarter": "2017Q3",
+   "loans": 43777,
+   "actual_default_rate": 0.2393,
+   "predicted_default_rate": 0.185,
+   "psi": {
+    "loan_amount": 0.0374,
+    "log_income": 0.0531,
+    "loan_to_income": 0.0795,
+    "dti": 0.0389,
+    "fico": 0.0167,
+    "emp_length_years": 0.0344,
+    "dti_unknown": 0.007,
+    "emp_length_unknown": 0.013,
+    "purpose": 0.0625,
+    "home_ownership": 0.009,
+    "addr_state": 0.0839
+   },
+   "max_psi_feature": "addr_state",
+   "status": "stable"
+  },
+  {
+   "quarter": "2017Q4",
+   "loans": 34026,
+   "actual_default_rate": 0.2148,
+   "predicted_default_rate": 0.1787,
+   "psi": {
+    "loan_amount": 0.0485,
+    "log_income": 0.0709,
+    "loan_to_income": 0.0735,
+    "dti": 0.0584,
+    "fico": 0.075,
+    "emp_length_years": 0.0422,
+    "dti_unknown": 0.0101,
+    "emp_length_unknown": 0.0215,
+    "purpose": 0.0878,
+    "home_ownership": 0.0225,
+    "addr_state": 0.0632
+   },
+   "max_psi_feature": "purpose",
+   "status": "stable"
+  },
+  {
+   "quarter": "2018Q1",
+   "loans": 22457,
+   "actual_default_rate": 0.1946,
+   "predicted_default_rate": 0.1772,
+   "psi": {
+    "loan_amount": 0.0597,
+    "log_income": 0.0797,
+    "loan_to_income": 0.0705,
+    "dti": 0.0595,
+    "fico": 0.1188,
+    "emp_length_years": 0.0405,
+    "dti_unknown": 0.0094,
+    "emp_length_unknown": 0.0286,
+    "purpose": 0.1026,
+    "home_ownership": 0.0228,
+    "addr_state": 0.0693
+   },
+   "max_psi_feature": "fico",
+   "status": "moderate shift"
+  },
+  {
+   "quarter": "2018Q2",
+   "loans": 18404,
+   "actual_default_rate": 0.1813,
+   "predicted_default_rate": 0.1757,
+   "psi": {
+    "loan_amount": 0.0703,
+    "log_income": 0.0817,
+    "loan_to_income": 0.0935,
+    "dti": 0.0613,
+    "fico": 0.1104,
+    "emp_length_years": 0.0364,
+    "dti_unknown": 0.0098,
+    "emp_length_unknown": 0.0276,
+    "purpose": 0.1303,
+    "home_ownership": 0.0262,
+    "addr_state": 0.0791
+   },
+   "max_psi_feature": "purpose",
+   "status": "moderate shift"
+  },
+  {
+   "quarter": "2018Q3",
+   "loans": 10281,
+   "actual_default_rate": 0.0989,
+   "predicted_default_rate": 0.1663,
+   "psi": {
+    "loan_amount": 0.0652,
+    "log_income": 0.114,
+    "loan_to_income": 0.1354,
+    "dti": 0.0516,
+    "fico": 0.1296,
+    "emp_length_years": 0.0317,
+    "dti_unknown": 0.0091,
+    "emp_length_unknown": 0.0216,
+    "purpose": 0.0688,
+    "home_ownership": 0.0293,
+    "addr_state": 0.0663
+   },
+   "max_psi_feature": "loan_to_income",
+   "status": "moderate shift"
+  },
+  {
+   "quarter": "2018Q4",
+   "loans": 5018,
+   "actual_default_rate": 0.0243,
+   "predicted_default_rate": 0.1592,
+   "psi": {
+    "loan_amount": 0.1132,
+    "log_income": 0.1271,
+    "loan_to_income": 0.2246,
+    "dti": 0.0547,
+    "fico": 0.1831,
+    "emp_length_years": 0.0425,
+    "dti_unknown": 0.0073,
+    "emp_length_unknown": 0.0287,
+    "purpose": 0.0939,
+    "home_ownership": 0.0235,
+    "addr_state": 0.0641
+   },
+   "max_psi_feature": "loan_to_income",
+   "status": "moderate shift"
+  }
+ ]
+}

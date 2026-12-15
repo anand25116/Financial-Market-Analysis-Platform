@@ -1,0 +1,18 @@
+name: credit_risk
+version: "1.0"
+config-version: 2
+profile: credit_risk
+model-paths: ["models"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+vars:
+  train_last_year: 2014   # train on loans issued up to here
+  valid_year: 2015        # pick the model and threshold on this year; everything later is the test
+models:
+  credit_risk:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table
+flags:
+  send_anonymous_usage_stats: false

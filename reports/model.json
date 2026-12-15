@@ -1,0 +1,371 @@
+{
+ "features": [
+  "loan_amount",
+  "log_income",
+  "loan_to_income",
+  "dti",
+  "fico",
+  "emp_length_years",
+  "dti_unknown",
+  "emp_length_unknown",
+  "purpose",
+  "home_ownership",
+  "addr_state"
+ ],
+ "split": {
+  "train": {
+   "loans": 453804,
+   "first": "2007-06",
+   "last": "2014-12",
+   "default_rate": 0.1702
+  },
+  "valid": {
+   "loans": 375543,
+   "first": "2015-01",
+   "last": "2015-12",
+   "default_rate": 0.2018
+  },
+  "test": {
+   "loans": 518334,
+   "first": "2016-01",
+   "last": "2018-12",
+   "default_rate": 0.2242
+  }
+ },
+ "models": {
+  "logistic_regression": {
+   "valid": {
+    "auc": 0.6646,
+    "ks": 0.2372,
+    "brier": 0.153,
+    "mean_pred": 0.1794,
+    "default_rate": 0.2018,
+    "loans": 375543
+   },
+   "test": {
+    "auc": 0.6691,
+    "ks": 0.242,
+    "brier": 0.1666,
+    "mean_pred": 0.1689,
+    "default_rate": 0.2242,
+    "loans": 518334
+   },
+   "test_by_year": {
+    "2016": {
+     "auc": 0.6634,
+     "ks": 0.2342,
+     "brier": 0.1719,
+     "mean_pred": 0.1741,
+     "default_rate": 0.2328,
+     "loans": 293057
+    },
+    "2017": {
+     "auc": 0.6736,
+     "ks": 0.2471,
+     "brier": 0.1712,
+     "mean_pred": 0.1643,
+     "default_rate": 0.2313,
+     "loans": 169117
+    },
+    "2018": {
+     "auc": 0.6717,
+     "ks": 0.2497,
+     "brier": 0.1259,
+     "mean_pred": 0.1552,
+     "default_rate": 0.1575,
+     "loans": 56160
+    }
+   }
+  },
+  "gradient_boosting": {
+   "valid": {
+    "auc": 0.6678,
+    "ks": 0.241,
+    "brier": 0.1524,
+    "mean_pred": 0.1802,
+    "default_rate": 0.2018,
+    "loans": 375543
+   },
+   "test": {
+    "auc": 0.6696,
+    "ks": 0.2425,
+    "brier": 0.1664,
+    "mean_pred": 0.1689,
+    "default_rate": 0.2242,
+    "loans": 518334
+   },
+   "test_by_year": {
+    "2016": {
+     "auc": 0.6635,
+     "ks": 0.2329,
+     "brier": 0.1716,
+     "mean_pred": 0.1744,
+     "default_rate": 0.2328,
+     "loans": 293057
+    },
+    "2017": {
+     "auc": 0.674,
+     "ks": 0.2507,
+     "brier": 0.1709,
+     "mean_pred": 0.1644,
+     "default_rate": 0.2313,
+     "loans": 169117
+    },
+    "2018": {
+     "auc": 0.6763,
+     "ks": 0.2546,
+     "brier": 0.1257,
+     "mean_pred": 0.154,
+     "default_rate": 0.1575,
+     "loans": 56160
+    }
+   },
+   "test_calibration": [
+    {
+     "decile": 1,
+     "predicted": 0.0477,
+     "actual": 0.0673,
+     "loans": 51834
+    },
+    {
+     "decile": 2,
+     "predicted": 0.0818,
+     "actual": 0.1142,
+     "loans": 51833
+    },
+    {
+     "decile": 3,
+     "predicted": 0.1043,
+     "actual": 0.1453,
+     "loans": 51833
+    },
+    {
+     "decile": 4,
+     "predicted": 0.1244,
+     "actual": 0.1749,
+     "loans": 51834
+    },
+    {
+     "decile": 5,
+     "predicted": 0.1444,
+     "actual": 0.2,
+     "loans": 51833
+    },
+    {
+     "decile": 6,
+     "predicted": 0.1659,
+     "actual": 0.2269,
+     "loans": 51833
+    },
+    {
+     "decile": 7,
+     "predicted": 0.1906,
+     "actual": 0.2538,
+     "loans": 51834
+    },
+    {
+     "decile": 8,
+     "predicted": 0.2209,
+     "actual": 0.291,
+     "loans": 51833
+    },
+    {
+     "decile": 9,
+     "predicted": 0.2626,
+     "actual": 0.3393,
+     "loans": 51833
+    },
+    {
+     "decile": 10,
+     "predicted": 0.3466,
+     "actual": 0.4288,
+     "loans": 51834
+    }
+   ]
+  },
+  "gradient_boosting_recalibrated_2015": {
+   "valid": {
+    "auc": 0.6678,
+    "ks": 0.241,
+    "brier": 0.1519,
+    "mean_pred": 0.2018,
+    "default_rate": 0.2018,
+    "loans": 375543
+   },
+   "test": {
+    "auc": 0.6696,
+    "ks": 0.2425,
+    "brier": 0.1643,
+    "mean_pred": 0.1895,
+    "default_rate": 0.2242,
+    "loans": 518334
+   },
+   "test_by_year": {
+    "2016": {
+     "auc": 0.6635,
+     "ks": 0.2329,
+     "brier": 0.1694,
+     "mean_pred": 0.1955,
+     "default_rate": 0.2328,
+     "loans": 293057
+    },
+    "2017": {
+     "auc": 0.674,
+     "ks": 0.2507,
+     "brier": 0.1683,
+     "mean_pred": 0.1846,
+     "default_rate": 0.2313,
+     "loans": 169117
+    },
+    "2018": {
+     "auc": 0.6763,
+     "ks": 0.2546,
+     "brier": 0.126,
+     "mean_pred": 0.1731,
+     "default_rate": 0.1575,
+     "loans": 56160
+    }
+   },
+   "test_calibration": [
+    {
+     "decile": 1,
+     "predicted": 0.0551,
+     "actual": 0.0673,
+     "loans": 51834
+    },
+    {
+     "decile": 2,
+     "predicted": 0.0939,
+     "actual": 0.1142,
+     "loans": 51833
+    },
+    {
+     "decile": 3,
+     "predicted": 0.1193,
+     "actual": 0.1453,
+     "loans": 51833
+    },
+    {
+     "decile": 4,
+     "predicted": 0.1417,
+     "actual": 0.1749,
+     "loans": 51834
+    },
+    {
+     "decile": 5,
+     "predicted": 0.1639,
+     "actual": 0.2,
+     "loans": 51833
+    },
+    {
+     "decile": 6,
+     "predicted": 0.1876,
+     "actual": 0.2269,
+     "loans": 51833
+    },
+    {
+     "decile": 7,
+     "predicted": 0.2145,
+     "actual": 0.2538,
+     "loans": 51834
+    },
+    {
+     "decile": 8,
+     "predicted": 0.2474,
+     "actual": 0.291,
+     "loans": 51833
+    },
+    {
+     "decile": 9,
+     "predicted": 0.2921,
+     "actual": 0.3393,
+     "loans": 51833
+    },
+    {
+     "decile": 10,
+     "predicted": 0.38,
+     "actual": 0.4288,
+     "loans": 51834
+    }
+   ]
+  }
+ },
+ "chosen": "gradient_boosting",
+ "final": "gradient_boosting_recalibrated_2015",
+ "logistic_coefficients": {
+  "num__loan_amount": 0.1316,
+  "num__log_income": -0.0799,
+  "num__loan_to_income": 0.2465,
+  "num__dti": 0.1488,
+  "num__fico": -0.3867,
+  "num__emp_length_years": 0.0034,
+  "flag__dti_unknown": 0.0,
+  "flag__emp_length_unknown": 0.2145,
+  "cat__purpose_car": -0.2984,
+  "cat__purpose_credit_card": -0.5844,
+  "cat__purpose_debt_consolidation": -0.3168,
+  "cat__purpose_educational": 0.1219,
+  "cat__purpose_home_improvement": -0.1681,
+  "cat__purpose_house": -0.0498,
+  "cat__purpose_major_purchase": -0.1716,
+  "cat__purpose_medical": 0.0871,
+  "cat__purpose_moving": 0.1719,
+  "cat__purpose_other": 0.0006,
+  "cat__purpose_renewable_energy": 0.0491,
+  "cat__purpose_small_business": 0.5191,
+  "cat__purpose_vacation": 0.0126,
+  "cat__purpose_wedding": -0.4145,
+  "cat__home_ownership_MORTGAGE": -0.4113,
+  "cat__home_ownership_OTHER": -0.01,
+  "cat__home_ownership_OWN": -0.3789,
+  "cat__home_ownership_RENT": -0.2412,
+  "cat__addr_state_AK": -0.1567,
+  "cat__addr_state_AL": 0.1876,
+  "cat__addr_state_AR": 0.1509,
+  "cat__addr_state_AZ": -0.0103,
+  "cat__addr_state_CA": -0.0165,
+  "cat__addr_state_CO": -0.2447,
+  "cat__addr_state_CT": -0.0566,
+  "cat__addr_state_DC": -0.3699,
+  "cat__addr_state_DE": 0.0766,
+  "cat__addr_state_FL": 0.1025,
+  "cat__addr_state_GA": -0.0673,
+  "cat__addr_state_HI": -0.067,
+  "cat__addr_state_IL": -0.1027,
+  "cat__addr_state_IN": 0.0693,
+  "cat__addr_state_KS": -0.2448,
+  "cat__addr_state_KY": 0.0629,
+  "cat__addr_state_LA": 0.1294,
+  "cat__addr_state_MA": 0.0069,
+  "cat__addr_state_MD": 0.0994,
+  "cat__addr_state_MI": 0.0375,
+  "cat__addr_state_MN": 0.0122,
+  "cat__addr_state_MO": 0.1001,
+  "cat__addr_state_MS": 0.2897,
+  "cat__addr_state_MT": -0.1786,
+  "cat__addr_state_NC": 0.0492,
+  "cat__addr_state_NH": -0.3409,
+  "cat__addr_state_NJ": 0.1267,
+  "cat__addr_state_NM": 0.0998,
+  "cat__addr_state_NV": 0.1609,
+  "cat__addr_state_NY": 0.1192,
+  "cat__addr_state_OH": 0.0348,
+  "cat__addr_state_OK": 0.1705,
+  "cat__addr_state_OR": -0.2184,
+  "cat__addr_state_PA": 0.074,
+  "cat__addr_state_RI": 0.0112,
+  "cat__addr_state_SC": -0.1962,
+  "cat__addr_state_SD": -0.0349,
+  "cat__addr_state_TN": 0.148,
+  "cat__addr_state_TX": -0.071,
+  "cat__addr_state_UT": -0.0752,
+  "cat__addr_state_VA": 0.0741,
+  "cat__addr_state_VT": -0.1962,
+  "cat__addr_state_WA": -0.1832,
+  "cat__addr_state_WI": -0.0721,
+  "cat__addr_state_WV": -0.3057,
+  "cat__addr_state_WY": -0.2654,
+  "cat__addr_state_infrequent_sklearn": 0.0394
+ },
+ "logistic_intercept": -1.0502
+}
